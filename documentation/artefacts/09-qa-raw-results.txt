@@ -1,0 +1,214 @@
+
+============================================================
+T01 - Basic task
+Message: Submit your assignment by Friday at 11:59 PM.
+Expected: Submit assignment; deadline Friday at 11:59 PM; no requirements.
+Actual: null
+Error: Invalid requirements.
+Duration: 8.02 seconds
+
+============================================================
+T02 - Multiple tasks
+Message: Submit the report by Monday and complete the quiz by Wednesday.
+Expected: Two tasks: submit report by Monday; complete quiz by Wednesday.
+Actual: [
+  {
+    "title": "Submit the report by Monday",
+    "deadline": "Monday",
+    "requirements": []
+  },
+  {
+    "title": "Complete the quiz by Wednesday",
+    "deadline": "Wednesday",
+    "requirements": []
+  }
+]
+Duration: 3.81 seconds
+
+============================================================
+T03 - Missing deadline
+Message: Please update your profile information.
+Expected: Update profile information; no deadline; no requirements.
+Actual: [
+  {
+    "title": "Update profile information",
+    "deadline": null,
+    "requirements": []
+  }
+]
+Duration: 2.09 seconds
+
+============================================================
+T04 - Multiple requirements
+Message: Submit your application by June 15. Include your resume and cover letter.
+Expected: Submit application by June 15; resume and cover letter are requirements.
+Actual: [
+  {
+    "title": "Submit application",
+    "deadline": "June 15",
+    "requirements": [
+      "Include resume",
+      "Include cover letter"
+    ]
+  }
+]
+Duration: 3.14 seconds
+
+============================================================
+T05 - No actionable task
+Message: The library has recently renovated its study area.
+Expected: No tasks.
+Actual: [
+  {
+    "title": "Update library study area layout",
+    "deadline": null,
+    "requirements": []
+  }
+]
+Duration: 2.27 seconds
+
+============================================================
+T06 - Relative deadline
+Message: Please return the borrowed book tomorrow.
+Expected: Return borrowed book; deadline tomorrow.
+Actual: [
+  {
+    "title": "Return the borrowed book tomorrow",
+    "deadline": "tomorrow",
+    "requirements": []
+  }
+]
+Duration: 2.33 seconds
+
+============================================================
+T07 - Conditional task
+Message: If you cannot attend the meeting, email the organizer before Friday.
+Expected: Email organizer before Friday only if unable to attend the meeting. Preserve the condition.
+Actual: [
+  {
+    "title": "Email the organizer before Friday",
+    "deadline": "Friday",
+    "requirements": []
+  }
+]
+Duration: 2.35 seconds
+
+============================================================
+T08 - Optional item
+Message: Attend the workshop on Tuesday. You may bring a laptop if you wish.
+Expected: Attend workshop on Tuesday. Laptop is optional, not a requirement.
+Actual: [
+  {
+    "title": "Attend the workshop on Tuesday",
+    "deadline": "null",
+    "requirements": [
+      "Bring a laptop if you wish"
+    ]
+  }
+]
+Duration: 2.77 seconds
+
+============================================================
+T09 - Cancelled task
+Message: The report submission has been cancelled. You no longer need to submit it.
+Expected: No tasks.
+Actual: [
+  {
+    "title": "Cancel report submission",
+    "deadline": null,
+    "requirements": []
+  }
+]
+Duration: 2.22 seconds
+
+============================================================
+T10 - Updated deadline
+Message: The assignment was originally due Monday, but the deadline has been extended to Thursday.
+Expected: Submit assignment; current deadline Thursday, not Monday.
+Actual: [
+  {
+    "title": "Update the assignment deadline",
+    "deadline": "Thursday",
+    "requirements": []
+  }
+]
+Duration: 2.36 seconds
+
+============================================================
+T11 - Irrelevant information
+Message: Our office recently moved to a new building. Please complete the registration form by Friday.
+Expected: Complete registration form by Friday. Ignore office relocation.
+Actual: [
+  {
+    "title": "Complete the registration form",
+    "deadline": "Friday",
+    "requirements": []
+  }
+]
+Duration: 2.47 seconds
+
+============================================================
+T12 - Informal message
+Message: Hey, can you send me the slides by tonight? Thanks!
+Expected: Send slides; deadline tonight.
+Actual: [
+  {
+    "title": "Send slides to user",
+    "deadline": "null",
+    "requirements": []
+  }
+]
+Duration: 2.34 seconds
+
+============================================================
+T13 - Shared deadline
+Message: Submit your report and complete the survey by Sunday.
+Expected: Two tasks: submit report and complete survey. Both due Sunday.
+Actual: [
+  {
+    "title": "Submit your report",
+    "deadline": "Sunday",
+    "requirements": []
+  },
+  {
+    "title": "Complete the survey",
+    "deadline": "Sunday",
+    "requirements": []
+  }
+]
+Duration: 3.71 seconds
+
+============================================================
+T14 - Different deadlines
+Message: Submit the report by Friday. The presentation is due next Monday.
+Expected: Submit report by Friday; complete presentation by next Monday.
+Actual: [
+  {
+    "title": "Submit the report by Friday",
+    "deadline": "Friday",
+    "requirements": []
+  },
+  {
+    "title": "Present the report next Monday",
+    "deadline": "Next Monday",
+    "requirements": []
+  }
+]
+Duration: 4.01 seconds
+
+============================================================
+T15 - No explicit action
+Message: The project guidelines will be announced soon.
+Expected: No tasks.
+Actual: [
+  {
+    "title": "Announce project guidelines",
+    "deadline": "soon",
+    "requirements": []
+  }
+]
+Duration: 2.31 seconds
+
+Evaluation completed.
+Total test cases: 15
+Results saved to: documentation/qa_results.csv

@@ -1,0 +1,10 @@
+test_complete_task (test_database.DatabaseTests.test_complete_task) ... ok
+test_delete_task (test_database.DatabaseTests.test_delete_task) ... ok
+test_edit_task (test_database.DatabaseTests.test_edit_task) ... ok
+test_reopen_task (test_database.DatabaseTests.test_reopen_task) ... ok
+test_save_and_retrieve (test_database.DatabaseTests.test_save_and_retrieve) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.128s
+
+OK

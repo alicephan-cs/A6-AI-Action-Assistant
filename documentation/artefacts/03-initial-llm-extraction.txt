@@ -1,0 +1,56 @@
+Experiment: Initial LLM Extraction
+
+Model: Qwen2.5 1.5B
+Platform: Ollama 0.40.21
+Execution: CPU-only
+Model size: 986 MB
+
+Original prompt:
+Extract the actionable tasks, deadlines and requirements
+from the following message. Do not invent missing information.
+
+Message:
+Please submit your assignment by Friday at 11:59 PM.
+Include a report and a demonstration video.
+
+Expected output:
+Task: Submit assignment
+Deadline: Friday at 11:59 PM
+Requirements:
+- Include a report
+- Include a demonstration video
+
+Actual AI output:
+
+Tasks:
+- Submit the assignment
+- Include a report
+- Include a demonstration video
+
+Deadlines:
+- Report: As of today
+- Demonstration video: By Friday at 11:59 PM
+
+Requirements:
+- Submit by Friday at 11:59 PM
+- Include a report and a demonstration video
+- Report is due as of today
+
+Performance:
+Total duration: 7.075933937 seconds
+Generation rate: 16.14 tokens/second
+
+Evaluation:
+- Correctly identified the main task.
+- Correctly identified both required items.
+- Incorrectly treated requirements as separate tasks.
+- Incorrectly associated the deadline with the video.
+- Invented a separate deadline for the report.
+
+Decision:
+Do not accept the initial extraction as correct.
+Refine the prompt to define task, deadline and requirement
+relationships and enforce a structured output format.
+
+Status:
+Prompt refinement required.

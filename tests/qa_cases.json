@@ -1,0 +1,92 @@
+[
+  {
+    "id": "T01",
+    "scenario": "Basic task",
+    "message": "Submit your assignment by Friday at 11:59 PM.",
+    "expected": "Submit assignment; deadline Friday at 11:59 PM; no requirements."
+  },
+  {
+    "id": "T02",
+    "scenario": "Multiple tasks",
+    "message": "Submit the report by Monday and complete the quiz by Wednesday.",
+    "expected": "Two tasks: submit report by Monday; complete quiz by Wednesday."
+  },
+  {
+    "id": "T03",
+    "scenario": "Missing deadline",
+    "message": "Please update your profile information.",
+    "expected": "Update profile information; no deadline; no requirements."
+  },
+  {
+    "id": "T04",
+    "scenario": "Multiple requirements",
+    "message": "Submit your application by June 15. Include your resume and cover letter.",
+    "expected": "Submit application by June 15; resume and cover letter are requirements."
+  },
+  {
+    "id": "T05",
+    "scenario": "No actionable task",
+    "message": "The library has recently renovated its study area.",
+    "expected": "No tasks."
+  },
+  {
+    "id": "T06",
+    "scenario": "Relative deadline",
+    "message": "Please return the borrowed book tomorrow.",
+    "expected": "Return borrowed book; deadline tomorrow."
+  },
+  {
+    "id": "T07",
+    "scenario": "Conditional task",
+    "message": "If you cannot attend the meeting, email the organizer before Friday.",
+    "expected": "Email organizer before Friday only if unable to attend the meeting. Preserve the condition."
+  },
+  {
+    "id": "T08",
+    "scenario": "Optional item",
+    "message": "Attend the workshop on Tuesday. You may bring a laptop if you wish.",
+    "expected": "Attend workshop on Tuesday. Laptop is optional, not a requirement."
+  },
+  {
+    "id": "T09",
+    "scenario": "Cancelled task",
+    "message": "The report submission has been cancelled. You no longer need to submit it.",
+    "expected": "No tasks."
+  },
+  {
+    "id": "T10",
+    "scenario": "Updated deadline",
+    "message": "The assignment was originally due Monday, but the deadline has been extended to Thursday.",
+    "expected": "Submit assignment; current deadline Thursday, not Monday."
+  },
+  {
+    "id": "T11",
+    "scenario": "Irrelevant information",
+    "message": "Our office recently moved to a new building. Please complete the registration form by Friday.",
+    "expected": "Complete registration form by Friday. Ignore office relocation."
+  },
+  {
+    "id": "T12",
+    "scenario": "Informal message",
+    "message": "Hey, can you send me the slides by tonight? Thanks!",
+    "expected": "Send slides; deadline tonight."
+  },
+  {
+    "id": "T13",
+    "scenario": "Shared deadline",
+    "message": "Submit your report and complete the survey by Sunday.",
+    "expected": "Two tasks: submit report and complete survey. Both due Sunday."
+  },
+  {
+    "id": "T14",
+    "scenario": "Different deadlines",
+    "message": "Submit the report by Friday. The presentation is due next Monday.",
+    "expected": "Submit report by Friday; complete presentation by next Monday."
+  },
+  {
+    "id": "T15",
+    "scenario": "No explicit action",
+    "message": "The project guidelines will be announced soon.",
+    "expected": "No tasks."
+  }
+]
